@@ -1,7 +1,7 @@
 ---
 title: "Dispatch: The World Commerce Corporation — Spies, Bankers, and the Postwar Bazaar"
 description: "Part one: why OSS and BSC officers joined banking elites to found a private trade company. Part two: the WCC's strange, inconsistent, and sometimes alarming business record. Part three: a fair warning before we enter the fringe."
-pubDate: 2025-06-14T12:00:00Z
+pubDate: 2026-10-15T12:00:00Z
 category: "dispatch"
 tags: ["World Commerce Corporation", "OSS", "BSC", "William Donovan", "William Stephenson", "Permindex", "JFK", "UFOs", "global cabal", "Cold War", "Frank Ryan"]
 featured: false
@@ -130,7 +130,7 @@ Mainstream researchers have shown convincingly that much of the Permindex materi
 The unstable crossroads of the WCC's existence and the UFO canon is where things get truly weird — generally in one of three ways:
 
 1. **De Menocal the "UFO broker."** Fringe accounts claim WCC-associated figures in Latin American financing circles were involved in funding or "sanitizing" early UFO crash-material retrieval stories — money-laundering channels attached to the Roswell and Aztec-era saucer legends of the late 1940s. There's no primary source, obviously — mostly this is the recycled attribution *from the speculative literature*, applied magnetically to any organization with intelligence provenance.
-2. **"Intelligence-community cover for saucer retrieval."** The WCC's avionics/aircraft disposal business has been reinterpreted by some as cover for **exotic-technology retrieval and transport**, i.e., the company's planes supposedly moved crashed saucer hardware rather than crop dusters. This dovetails with the broader "majestic"-style lore in which OSS/CIA freemasonry, banking families, and anomalous craft all seat comfortably at the same table.
+2. **"Intelligence-community cover for saucer retrieval."** The WCC's avionics/aircraft disposal business has been reinterpreted by some as cover for **exotic-technology retrieval and transport**, i.e., the company's planes supposedly moved crashed saucer hardware rather than crop dusters. This dovetails with the broader "majestic"-style  in which OSS/CIA freemasonry, banking families, and anomalous craft all seat comfortably at the same table.
 3. **The "Cosmic Cartel."** The most expansive version claims the international banking families behind the WCC (Morgan, Banco de Bogotá, Transamerica) formed the financing backbone of a **global UFO cover-up cabal** — one that controls both the phenomenon itself and world commerce, using the WCC model as its template. In its strongest form, this becomes the fully-fledged **"breakaway civilization"** narrative: the secret elite in control of reverse-engineered technology for 80 years.
 
 Again — none of this is supported by a single verifiable primary document. It is the UFO canon doing what it always does: attaching nest-feather stories to whichever real organization has enough verified weirdness to plausibly host the fantasy.
@@ -167,4 +167,4 @@ The WCC is best understood not as proof of any conspiracy, but as a **template**
 
 ---
 
-*Dispatch generated from open-source research. Claims are layered as documented, legitimately suspected, or fringe lore, and should not be conflated.
+*Dispatch generated from open-source research. Claims are layered as documented, legitimately suspected, and fringe theories, and should not be conflated.
