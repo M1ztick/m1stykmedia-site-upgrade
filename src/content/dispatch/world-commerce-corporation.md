@@ -155,7 +155,7 @@ The WCC is best understood not as proof of any conspiracy, but as a **template**
 
 ---
 
-## Sources & Reading
+## Sources
 
 - *The New York Times*, "Anglo-U. S. Group Called 'Little ECA'" (January 2, 1949)
 - *The New York Times*, "World Trade Body Ready to Function" (September 24, 1947)
