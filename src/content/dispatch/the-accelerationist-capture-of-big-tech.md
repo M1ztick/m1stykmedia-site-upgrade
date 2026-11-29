@@ -15,7 +15,7 @@ tags:
   - elon-musk
   - ai-safety
   - techno-libertarianism
-featured: true
+featured: false
 ---
 
 ## The Philosophy That Went to Davos
