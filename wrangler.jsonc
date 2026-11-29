@@ -2,6 +2,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "m1stykmedia-site-upgrade",
   "compatibility_date": "2026-05-31",
+  "upload_source_maps": false,
   "observability": {
     "enabled": true
   },
