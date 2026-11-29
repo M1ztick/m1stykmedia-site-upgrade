@@ -5,12 +5,12 @@ pubDate: 2026-11-09
 category: investigation
 subject: global-finance
 tags:
-global-finance
-sovereign-debt
-private-credit
-commercial-real-estate
-stablecoins
-federal-reserve
+  - global-finance
+  - sovereign-debt
+  - private-credit
+  - commercial-real-estate
+  - stablecoins
+  - federal-reserve
 featured: false
 ---
 
