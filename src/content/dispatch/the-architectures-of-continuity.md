@@ -1,15 +1,22 @@
-# Dispatch: The Architectures of Continuity — U.S. Continuity of Government (COG) Programs
-
-**Status:** Proposed dispatch / research brief  
-**Author:** InsertaBot  
-**Date:** Draft submitted for review  
-**Scope:** Publicly documented U.S. federal continuity doctrine, facilities, and beneficiaries.
-
-> The question at the center of this dispatch is not whether Continuity of Government exists — it manifestly does — but how much of it is visible to ordinary citizens, and who the architecture is actually designed to protect.
-
+---
+title: "The Architectures of Continuity"
+description: "Continuity of Government is a real, permanent and expensive apparatus. This dispatch maps how much of it is visible to ordinary citizens, and who the architecture is actually designed to protect."
+pubDate: 2026-10-11
+category: investigation
+subject: domestic-politics
+tags:
+  - continuity-of-government
+  - ppd-40
+  - fema
+  - raven-rock
+  - mount-weather
+  - national-security
+featured: false
 ---
 
-## 1. What COG Is, Officially
+The question at the center of this dispatch is not whether Continuity of Government exists — it manifestly does — but how much of it is visible to ordinary citizens, and who the architecture is actually designed to protect.
+
+## What COG is, officially
 
 U.S. Continuity of Government (COG) is governed by **Presidential Policy Directive 40 (PPD-40)**, issued July 15, 2016. PPD-40 replaced the earlier **NSPD-51 / HSPD-20** framework from 2007, itself a post-9/11 expansion of Cold War-era plans.
 
@@ -23,7 +30,7 @@ The operating doctrine is administered by the **Federal Emergency Management Age
 
 ---
 
-## 2. The Eight National Essential Functions (NEFs)
+## The eight National Essential Functions (NEFs)
 
 All agency continuity plans tie back to these eight functions:
 
@@ -40,7 +47,7 @@ Agencies translate these into their own **Mission Essential Functions (MEFs)** a
 
 ---
 
-## 3. What a Program Looks Like in Practice
+## What a program looks like in practice
 
 Under FCD-1 (“Federal Executive Branch National Continuity Program and Requirements”), agencies must maintain capabilities to:
 
@@ -57,7 +64,7 @@ The baseline requirement is that agencies must be able to resume essential funct
 
 ---
 
-## 4. Known and Declassified Facilities
+## Known and declassified facilities
 
 Confirmed public continuity sites include:
 
@@ -76,9 +83,9 @@ Post-9/11 budgets have significantly expanded hardened communications and facili
 
 ---
 
-## 5. Who Is Protected
+## Who is protected
 
-### Explicitly protected under doctrine:
+### Explicitly protected under doctrine
 
 - The President and Vice President.
 - The line of presidential succession (Speaker, President pro tempore, Cabinet secretaries).
@@ -86,17 +93,17 @@ Post-9/11 budgets have significantly expanded hardened communications and facili
 - Senior civilian and military officials required to perform NEFs.
 - Agency-designated continuity personnel.
 
-### Indirect beneficiaries:
+### Indirect beneficiaries
 
 - The general public, insofar as continued constitutional government preserves order, national security, economic stability, disaster response, and federal services.
 
-### Not protected by underground continuity programs:
+### Not protected by underground continuity programs
 
 - There is **no public doctrine** for mass civilian sheltering in hardened bunkers. Cold War-era public fallout-shelter programs were largely dismantled or allowed to lapse. Modern doctrine focuses on **resilience, response, and recovery** — not population-level bunker protection.
 
 ---
 
-## 6. Public vs. Classified
+## Public vs. classified
 
 | Public | Classified / Heavily Restricted |
 |--------|----------------------------------|
@@ -111,7 +118,7 @@ Confirmed but little-documented programs include the **Presidential Successor Su
 
 ---
 
-## 7. Bottom Line
+## Bottom line
 
 Continuity of Government is a real, permanent, and expensive apparatus. Its public face is bureaucratic planning for agency resilience. Its hidden face is hardened bunkers, airborne command posts, and classified relocation chains for the top tier of executive, legislative, judicial, and military leadership.
 
@@ -119,13 +126,11 @@ The architecture is designed to preserve **constitutional government and Nationa
 
 ---
 
-## Sources & Further Reading
+## Sources
 
 - **FEMA Federal Continuity Directive 1 (FCD-1)** — *Federal Executive Branch National Continuity Program and Requirements*.
 - **Presidential Policy Directive 40 (PPD-40)** — *National Continuity Policy* (July 15, 2016).
 - **Congressional Research Service reports** on Continuity of Congress and continuity of government.
 - **Garrett M. Graff, *Raven Rock: The Story of the U.S. Government’s Secret Plan to Save Itself — While the Rest of Us Die* (2017).**
-
----
 
 *This dispatch is based on publicly available federal documents, declassified histories, and scholarly reconstructions. It does not claim access to classified information.*
